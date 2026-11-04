@@ -2,11 +2,50 @@
 
 [![Certificates](https://img.shields.io/badge/Verified-Credentials-brightgreen?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/netflixscreenservicestore-rgb/Certificates)
 [![n8n Certified](https://img.shields.io/badge/n8n-Certified_QS101-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382)
-[![Anthropic Academy](https://img.shields.io/badge/Anthropic-Certified_Claude_101-19C37D?style=for-the-badge&logo=anthropic&logoColor=white)](assets/anthropic-claude-101-certification.pdf)
+[![Anthropic Academy](https://img.shields.io/badge/Anthropic-Certified_Claude_101-19C37D?style=for-the-badge&logo=anthropic&logoColor=white)](assets/anthropic-claude-101-certification.png)
 [![IEEE Member](https://img.shields.io/badge/IEEE-Prompt_Engineering_Award-00629B?style=for-the-badge&logo=ieee&logoColor=white)](assets/ieee-usa-prompt-engineering-certification.jpeg)
 
 > **Curated repository of official professional certifications, academic honors, and technical accreditations earned by Faisal Rasool.**  
 > Rather than static transcripts, every credential in this repository is directly tied to a production project demonstrating applied competence.
+
+---
+
+## 🖼️ Certificate Visual Showcase
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382">
+        <img src="assets/n8n-quickstart-certification.png" alt="n8n Quickstart Certification" width="100%" />
+      </a>
+      <br />
+      <strong>n8n Quickstart (QS101) — n8n Academy</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/anthropic-claude-101-certification.pdf">
+        <img src="assets/anthropic-claude-101-certification.png" alt="Anthropic Claude 101" width="100%" />
+      </a>
+      <br />
+      <strong>Claude 101 — Anthropic Academy</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/anthropic-ai-fluency-framework-certification.pdf">
+        <img src="assets/anthropic-ai-fluency-framework-certification.png" alt="Anthropic AI Fluency" width="100%" />
+      </a>
+      <br />
+      <strong>AI Fluency: Framework & Foundations — Anthropic</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/ieee-usa-prompt-engineering-certification.jpeg">
+        <img src="assets/ieee-usa-prompt-engineering-certification.jpeg" alt="IEEE Prompt Engineering" width="100%" />
+      </a>
+      <br />
+      <strong>Prompt Engineering Excellence — IEEE & Univ. of South Asia</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -51,9 +90,12 @@
 Certificates/
 ├── assets/
 │   ├── anthropic-ai-fluency-framework-certification.pdf
+│   ├── anthropic-ai-fluency-framework-certification.png
 │   ├── anthropic-claude-101-certification.pdf
+│   ├── anthropic-claude-101-certification.png
 │   ├── ieee-usa-prompt-engineering-certification.jpeg
-│   └── n8n-quickstart-certification.pdf
+│   ├── n8n-quickstart-certification.pdf
+│   └── n8n-quickstart-certification.png
 ├── LICENSE
 └── README.md
 ```
