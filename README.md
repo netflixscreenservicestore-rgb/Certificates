@@ -66,10 +66,10 @@ Certificates and academic honors earned by Faisal Rasool, with verification link
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 01 | Certificate of Robotics Completion (AI Winner, Robo Day) | University of South Asia (Dept. of CS) | Dec 3, 2026 | [Image](assets/robotics-ai-winner-usa-2026.jpg) | Robotics & AI coursework |
 | 02 | Fundamentals of Agents (Unit 1) | Hugging Face | Aug 24, 2026 | [Profile](https://huggingface.co/FaisalRasool) | AI agent workflows |
-| 03 | n8n Quickstart (QS101) | n8n Academy | Aug 2, 2026 | [Verify](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382) / [PDF](assets/n8n-quickstart-certification.pdf) | [n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite) |
+| 03 | n8n Quickstart (QS101) | n8n Academy | Aug 2, 2026 | [Verify](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382) / [PDF](assets/n8n-quickstart-certification.pdf) | [n8n-ai-automation-suite](https://github.com/faisalrasooldev/n8n-ai-automation-suite) |
 | 04 | Claude 101 | Anthropic Academy | 2026 | `5k9mn6fgw5gb-1785459227` / [PDF](assets/anthropic-claude-101-certification.pdf) | Lead enrichment workflows |
 | 05 | AI Fluency: Framework & Foundations | Anthropic (with UCC & HEA) | 2026 | `nw726o6ncin5-1785531454` / [PDF](assets/anthropic-ai-fluency-framework-certification.pdf) | Groq & Gemini chaining |
-| 06 | Prompt Engineering Excellence | IEEE Student Branch & Univ. of South Asia | Jul 14, 2026 | [Image](assets/ieee-usa-prompt-engineering-certification.jpeg) | [deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend) |
+| 06 | Prompt Engineering Excellence | IEEE Student Branch & Univ. of South Asia | Jul 14, 2026 | [Image](assets/ieee-usa-prompt-engineering-certification.jpeg) | [deepfake-detection-backend](https://github.com/faisalrasooldev/deepfake-detection-backend) |
 
 ---
 
